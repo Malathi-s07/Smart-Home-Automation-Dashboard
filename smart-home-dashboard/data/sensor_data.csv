@@ -1,0 +1,601 @@
+timestamp,room,temperature,humidity,light_intensity,smoke_level,motion,scenario
+2026-01-01 00:00:00,Living Room,26.6,48.8,636.4,7.0,1,Normal
+2026-01-01 00:00:00,Bedroom,27.9,55.2,603.7,1.3,0,Normal
+2026-01-01 00:00:00,Kitchen,24.2,58.5,539.7,8.2,0,Normal
+2026-01-01 00:01:00,Living Room,23.4,51.1,278.7,8.3,0,Normal
+2026-01-01 00:01:00,Bedroom,26.5,47.1,686.8,8.9,0,Normal
+2026-01-01 00:01:00,Kitchen,23.2,49.3,269.7,1.5,0,Normal
+2026-01-01 00:02:00,Living Room,26.5,59.4,396.6,3.7,0,Normal
+2026-01-01 00:02:00,Bedroom,23.1,42.6,464.1,2.3,0,Normal
+2026-01-01 00:02:00,Kitchen,24.6,56.7,565.1,3.1,0,Normal
+2026-01-01 00:03:00,Living Room,26.8,47.7,379.7,6.8,1,Normal
+2026-01-01 00:03:00,Bedroom,23.2,40.1,604.1,6.6,0,Normal
+2026-01-01 00:03:00,Kitchen,26.7,49.2,505.9,1.4,1,Normal
+2026-01-01 00:04:00,Living Room,26.0,49.4,504.4,7.6,0,Normal
+2026-01-01 00:04:00,Bedroom,25.3,51.2,386.8,0.3,0,Normal
+2026-01-01 00:04:00,Kitchen,23.3,48.2,634.0,2.3,1,Normal
+2026-01-01 00:05:00,Living Room,23.7,45.9,547.9,5.6,0,Normal
+2026-01-01 00:05:00,Bedroom,26.0,48.1,616.3,1.7,1,Normal
+2026-01-01 00:05:00,Kitchen,22.5,54.4,457.8,1.6,0,Normal
+2026-01-01 00:06:00,Living Room,22.9,53.9,450.8,3.8,0,Normal
+2026-01-01 00:06:00,Bedroom,25.8,47.2,289.4,1.2,0,Normal
+2026-01-01 00:06:00,Kitchen,27.5,54.0,369.6,9.7,0,Normal
+2026-01-01 00:07:00,Living Room,26.3,49.0,372.5,1.0,0,Normal
+2026-01-01 00:07:00,Bedroom,24.7,44.0,387.7,5.8,1,Normal
+2026-01-01 00:07:00,Kitchen,27.1,55.2,573.8,4.3,0,Normal
+2026-01-01 00:08:00,Living Room,25.5,53.0,288.0,4.2,1,Normal
+2026-01-01 00:08:00,Bedroom,25.0,46.6,315.0,1.0,0,Normal
+2026-01-01 00:08:00,Kitchen,23.0,58.5,511.5,3.5,0,Normal
+2026-01-01 00:09:00,Living Room,22.1,59.2,467.0,7.8,1,Normal
+2026-01-01 00:09:00,Bedroom,24.9,49.8,672.0,5.7,0,Normal
+2026-01-01 00:09:00,Kitchen,23.6,46.6,484.3,4.4,1,Normal
+2026-01-01 00:10:00,Living Room,27.0,57.9,313.1,5.5,1,Normal
+2026-01-01 00:10:00,Bedroom,26.0,45.6,546.7,7.3,0,Normal
+2026-01-01 00:10:00,Kitchen,22.6,58.3,353.6,0.4,0,Normal
+2026-01-01 00:11:00,Living Room,24.2,56.6,613.7,3.2,0,Normal
+2026-01-01 00:11:00,Bedroom,23.7,50.3,365.2,9.4,1,Normal
+2026-01-01 00:11:00,Kitchen,22.3,48.7,696.6,8.9,0,Normal
+2026-01-01 00:12:00,Living Room,27.3,57.9,483.5,3.2,0,Normal
+2026-01-01 00:12:00,Bedroom,26.0,47.5,292.5,7.5,1,Normal
+2026-01-01 00:12:00,Kitchen,27.6,44.8,305.2,8.3,1,Normal
+2026-01-01 00:13:00,Living Room,23.1,52.0,643.6,2.0,0,Normal
+2026-01-01 00:13:00,Bedroom,26.7,59.4,475.3,1.4,1,Normal
+2026-01-01 00:13:00,Kitchen,23.4,42.6,554.9,1.2,0,Normal
+2026-01-01 00:14:00,Living Room,26.2,51.6,339.9,8.0,0,Normal
+2026-01-01 00:14:00,Bedroom,26.4,42.6,305.7,9.3,0,Normal
+2026-01-01 00:14:00,Kitchen,23.8,49.8,548.3,9.6,1,Normal
+2026-01-01 00:15:00,Living Room,27.5,40.5,499.8,6.3,1,Normal
+2026-01-01 00:15:00,Bedroom,22.8,48.4,684.8,6.0,0,Normal
+2026-01-01 00:15:00,Kitchen,26.8,49.3,603.1,0.2,1,Normal
+2026-01-01 00:16:00,Living Room,27.0,55.9,354.7,5.3,0,Normal
+2026-01-01 00:16:00,Bedroom,27.2,52.1,435.7,3.7,0,Normal
+2026-01-01 00:16:00,Kitchen,25.9,57.3,454.3,2.5,1,Normal
+2026-01-01 00:17:00,Living Room,26.5,56.3,297.4,0.7,0,Normal
+2026-01-01 00:17:00,Bedroom,22.9,56.5,389.7,1.4,0,Normal
+2026-01-01 00:17:00,Kitchen,23.0,45.7,319.1,1.2,1,Normal
+2026-01-01 00:18:00,Living Room,22.3,43.5,274.0,5.9,0,Normal
+2026-01-01 00:18:00,Bedroom,24.4,46.4,477.0,8.8,0,Normal
+2026-01-01 00:18:00,Kitchen,22.3,43.6,356.5,2.5,0,Normal
+2026-01-01 00:19:00,Living Room,24.5,41.0,418.1,5.2,1,Normal
+2026-01-01 00:19:00,Bedroom,27.0,41.0,666.2,1.0,0,Normal
+2026-01-01 00:19:00,Kitchen,27.4,59.6,610.9,7.8,0,Normal
+2026-01-01 00:20:00,Living Room,26.7,42.7,491.2,5.1,0,Normal
+2026-01-01 00:20:00,Bedroom,24.8,47.7,537.8,2.7,1,Normal
+2026-01-01 00:20:00,Kitchen,24.9,48.3,354.7,3.7,0,Normal
+2026-01-01 00:21:00,Living Room,24.0,47.6,558.6,3.0,0,Normal
+2026-01-01 00:21:00,Bedroom,27.5,49.6,397.8,5.4,0,Normal
+2026-01-01 00:21:00,Kitchen,25.9,56.1,489.7,6.3,1,Normal
+2026-01-01 00:22:00,Living Room,26.4,44.0,562.7,8.6,1,Normal
+2026-01-01 00:22:00,Bedroom,25.7,41.9,576.6,0.8,0,Normal
+2026-01-01 00:22:00,Kitchen,22.8,59.2,610.4,5.9,0,Normal
+2026-01-01 00:23:00,Living Room,26.8,58.9,364.0,5.9,1,Normal
+2026-01-01 00:23:00,Bedroom,25.7,43.4,504.2,5.7,0,Normal
+2026-01-01 00:23:00,Kitchen,25.1,55.3,609.7,4.9,0,Normal
+2026-01-01 00:24:00,Living Room,27.6,42.4,302.7,0.9,0,Normal
+2026-01-01 00:24:00,Bedroom,24.5,55.5,552.1,3.3,0,Normal
+2026-01-01 00:24:00,Kitchen,26.6,45.4,413.9,3.1,1,Normal
+2026-01-01 00:25:00,Living Room,22.9,58.7,447.1,3.8,0,Normal
+2026-01-01 00:25:00,Bedroom,25.3,58.7,601.1,4.8,0,Normal
+2026-01-01 00:25:00,Kitchen,27.9,54.4,678.0,1.2,0,Normal
+2026-01-01 00:26:00,Living Room,25.8,42.4,514.7,6.9,1,Normal
+2026-01-01 00:26:00,Bedroom,24.7,56.5,382.9,4.6,0,Normal
+2026-01-01 00:26:00,Kitchen,23.8,58.4,601.6,1.1,0,Normal
+2026-01-01 00:27:00,Living Room,27.3,45.7,626.6,1.1,0,Normal
+2026-01-01 00:27:00,Bedroom,26.0,53.0,290.7,9.0,1,Normal
+2026-01-01 00:27:00,Kitchen,23.4,42.9,599.5,2.0,0,Normal
+2026-01-01 00:28:00,Living Room,25.9,40.7,252.4,0.5,0,Normal
+2026-01-01 00:28:00,Bedroom,26.8,44.8,632.2,0.6,0,Normal
+2026-01-01 00:28:00,Kitchen,27.6,55.4,564.2,8.4,1,Normal
+2026-01-01 00:29:00,Living Room,23.2,42.5,477.0,7.5,0,Normal
+2026-01-01 00:29:00,Bedroom,27.1,43.1,580.6,1.9,1,Normal
+2026-01-01 00:29:00,Kitchen,26.3,59.6,525.2,0.5,0,Normal
+2026-01-01 00:30:00,Living Room,22.3,57.7,569.3,1.7,1,Normal
+2026-01-01 00:30:00,Bedroom,23.1,59.6,456.4,7.8,0,Normal
+2026-01-01 00:30:00,Kitchen,25.4,42.9,675.7,3.0,0,Normal
+2026-01-01 00:31:00,Living Room,26.2,53.0,673.3,1.5,0,Normal
+2026-01-01 00:31:00,Bedroom,24.4,49.5,303.6,1.3,1,Normal
+2026-01-01 00:31:00,Kitchen,23.8,48.6,524.9,6.3,0,Normal
+2026-01-01 00:32:00,Living Room,24.5,44.4,514.7,3.2,1,Normal
+2026-01-01 00:32:00,Bedroom,24.5,49.5,351.5,5.7,0,Normal
+2026-01-01 00:32:00,Kitchen,26.2,53.0,543.6,3.2,0,Normal
+2026-01-01 00:33:00,Living Room,25.3,48.6,531.7,3.6,0,Normal
+2026-01-01 00:33:00,Bedroom,26.4,57.7,664.5,5.0,0,Normal
+2026-01-01 00:33:00,Kitchen,26.8,46.3,626.8,4.9,1,Normal
+2026-01-01 00:34:00,Living Room,22.4,56.8,275.0,2.8,0,Normal
+2026-01-01 00:34:00,Bedroom,23.0,46.3,584.2,0.1,0,Normal
+2026-01-01 00:34:00,Kitchen,27.1,47.4,319.1,6.0,1,Normal
+2026-01-01 00:35:00,Living Room,24.2,59.2,698.0,7.7,0,Normal
+2026-01-01 00:35:00,Bedroom,26.1,54.1,424.5,6.4,1,Normal
+2026-01-01 00:35:00,Kitchen,23.3,50.5,323.7,1.7,0,Normal
+2026-01-01 00:36:00,Living Room,27.9,51.1,627.6,9.9,1,Normal
+2026-01-01 00:36:00,Bedroom,24.7,47.9,286.0,7.6,0,Normal
+2026-01-01 00:36:00,Kitchen,24.8,43.0,331.4,9.1,1,Normal
+2026-01-01 00:37:00,Living Room,23.4,45.8,470.6,5.9,0,Normal
+2026-01-01 00:37:00,Bedroom,22.5,44.9,629.6,6.4,0,Normal
+2026-01-01 00:37:00,Kitchen,26.0,55.3,276.1,3.7,0,Normal
+2026-01-01 00:38:00,Living Room,24.0,56.9,467.2,7.7,0,Normal
+2026-01-01 00:38:00,Bedroom,25.0,58.2,514.2,8.5,0,Normal
+2026-01-01 00:38:00,Kitchen,25.0,50.6,297.2,4.0,0,Normal
+2026-01-01 00:39:00,Living Room,25.8,43.6,402.5,1.9,1,Normal
+2026-01-01 00:39:00,Bedroom,27.6,49.0,388.4,6.0,1,Normal
+2026-01-01 00:39:00,Kitchen,23.7,54.1,535.2,9.8,0,Normal
+2026-01-01 00:40:00,Living Room,24.9,55.2,656.5,7.2,0,Normal
+2026-01-01 00:40:00,Bedroom,26.7,57.3,301.3,7.3,0,Normal
+2026-01-01 00:40:00,Kitchen,25.3,53.1,686.4,9.8,1,Normal
+2026-01-01 00:41:00,Living Room,26.4,55.0,405.9,1.2,1,Normal
+2026-01-01 00:41:00,Bedroom,26.7,49.8,693.5,4.6,0,Normal
+2026-01-01 00:41:00,Kitchen,24.5,55.9,288.2,5.6,0,Normal
+2026-01-01 00:42:00,Living Room,27.5,56.5,266.6,3.7,1,Normal
+2026-01-01 00:42:00,Bedroom,22.7,53.5,571.0,7.7,0,Normal
+2026-01-01 00:42:00,Kitchen,26.4,56.0,272.0,2.3,0,Normal
+2026-01-01 00:43:00,Living Room,27.1,40.1,481.6,6.8,1,Normal
+2026-01-01 00:43:00,Bedroom,24.4,57.9,552.2,2.4,0,Normal
+2026-01-01 00:43:00,Kitchen,24.1,57.1,384.5,5.9,0,Normal
+2026-01-01 00:44:00,Living Room,23.6,57.7,334.4,0.8,0,Normal
+2026-01-01 00:44:00,Bedroom,26.3,56.1,699.4,3.0,0,Normal
+2026-01-01 00:44:00,Kitchen,22.8,51.5,698.9,7.0,0,Normal
+2026-01-01 00:45:00,Living Room,24.4,58.3,473.6,1.3,0,Normal
+2026-01-01 00:45:00,Bedroom,22.4,44.0,258.0,4.5,0,Normal
+2026-01-01 00:45:00,Kitchen,24.1,48.4,681.6,7.5,0,Normal
+2026-01-01 00:46:00,Living Room,23.7,57.9,355.8,3.3,0,Normal
+2026-01-01 00:46:00,Bedroom,25.2,54.8,515.8,6.5,1,Normal
+2026-01-01 00:46:00,Kitchen,23.4,46.4,319.9,8.7,1,Normal
+2026-01-01 00:47:00,Living Room,25.4,55.8,602.7,4.4,0,Normal
+2026-01-01 00:47:00,Bedroom,28.0,53.5,616.6,9.0,0,Normal
+2026-01-01 00:47:00,Kitchen,23.1,51.2,295.9,6.5,0,Normal
+2026-01-01 00:48:00,Living Room,25.1,48.7,266.1,9.6,1,Normal
+2026-01-01 00:48:00,Bedroom,22.2,44.9,279.5,4.6,0,Normal
+2026-01-01 00:48:00,Kitchen,23.9,41.0,300.2,3.8,1,Normal
+2026-01-01 00:49:00,Living Room,26.2,44.1,385.9,3.9,0,Normal
+2026-01-01 00:49:00,Bedroom,22.0,42.2,638.2,0.0,0,Normal
+2026-01-01 00:49:00,Kitchen,24.9,46.7,444.1,7.8,0,Normal
+2026-01-01 00:50:00,Living Room,23.3,46.4,28.0,4.8,1,Dark room with motion
+2026-01-01 00:50:00,Bedroom,23.1,46.6,93.4,0.5,1,Dark room with motion
+2026-01-01 00:50:00,Kitchen,25.6,43.0,9.5,1.4,1,Dark room with motion
+2026-01-01 00:51:00,Living Room,22.0,43.8,8.0,1.1,1,Dark room with motion
+2026-01-01 00:51:00,Bedroom,23.2,51.4,61.1,8.5,1,Dark room with motion
+2026-01-01 00:51:00,Kitchen,26.3,52.4,20.5,7.7,1,Dark room with motion
+2026-01-01 00:52:00,Living Room,23.3,58.4,48.2,6.0,0,Dark room with motion
+2026-01-01 00:52:00,Bedroom,23.8,56.3,35.2,8.0,1,Dark room with motion
+2026-01-01 00:52:00,Kitchen,23.1,48.3,35.2,0.8,1,Dark room with motion
+2026-01-01 00:53:00,Living Room,23.7,40.4,20.7,7.3,1,Dark room with motion
+2026-01-01 00:53:00,Bedroom,25.7,46.3,89.6,5.9,1,Dark room with motion
+2026-01-01 00:53:00,Kitchen,22.7,53.9,21.4,5.1,0,Dark room with motion
+2026-01-01 00:54:00,Living Room,22.0,40.3,99.3,5.8,1,Dark room with motion
+2026-01-01 00:54:00,Bedroom,26.5,57.6,55.9,6.2,1,Dark room with motion
+2026-01-01 00:54:00,Kitchen,22.3,51.9,33.0,6.6,1,Dark room with motion
+2026-01-01 00:55:00,Living Room,22.1,51.9,27.0,8.7,1,Dark room with motion
+2026-01-01 00:55:00,Bedroom,25.1,51.1,42.6,6.8,1,Dark room with motion
+2026-01-01 00:55:00,Kitchen,24.8,55.2,98.4,4.2,1,Dark room with motion
+2026-01-01 00:56:00,Living Room,22.1,55.9,54.4,4.1,1,Dark room with motion
+2026-01-01 00:56:00,Bedroom,26.4,47.9,69.8,1.5,0,Dark room with motion
+2026-01-01 00:56:00,Kitchen,22.9,44.0,86.6,9.1,1,Dark room with motion
+2026-01-01 00:57:00,Living Room,24.3,54.7,88.4,3.8,1,Dark room with motion
+2026-01-01 00:57:00,Bedroom,25.7,54.6,79.4,5.7,1,Dark room with motion
+2026-01-01 00:57:00,Kitchen,26.5,57.3,80.8,1.0,1,Dark room with motion
+2026-01-01 00:58:00,Living Room,25.7,40.5,98.0,3.8,1,Dark room with motion
+2026-01-01 00:58:00,Bedroom,26.4,47.9,35.3,6.1,1,Dark room with motion
+2026-01-01 00:58:00,Kitchen,24.0,52.0,93.9,4.7,1,Dark room with motion
+2026-01-01 00:59:00,Living Room,23.9,47.9,17.5,1.6,1,Dark room with motion
+2026-01-01 00:59:00,Bedroom,23.7,59.1,28.1,1.0,1,Dark room with motion
+2026-01-01 00:59:00,Kitchen,26.4,45.6,24.2,1.9,1,Dark room with motion
+2026-01-01 01:00:00,Living Room,24.3,45.2,9.3,4.8,0,Dark room with motion
+2026-01-01 01:00:00,Bedroom,25.3,49.9,15.5,2.5,1,Dark room with motion
+2026-01-01 01:00:00,Kitchen,25.8,57.5,90.7,9.8,0,Dark room with motion
+2026-01-01 01:01:00,Living Room,26.8,41.4,18.1,3.0,1,Dark room with motion
+2026-01-01 01:01:00,Bedroom,22.5,56.9,63.6,5.4,1,Dark room with motion
+2026-01-01 01:01:00,Kitchen,23.3,43.2,85.9,5.8,1,Dark room with motion
+2026-01-01 01:02:00,Living Room,23.5,47.4,43.5,7.6,1,Dark room with motion
+2026-01-01 01:02:00,Bedroom,23.0,58.8,16.5,9.0,1,Dark room with motion
+2026-01-01 01:02:00,Kitchen,23.3,56.9,22.1,4.1,1,Dark room with motion
+2026-01-01 01:03:00,Living Room,23.2,54.2,85.9,8.7,1,Dark room with motion
+2026-01-01 01:03:00,Bedroom,24.7,45.0,28.3,1.6,1,Dark room with motion
+2026-01-01 01:03:00,Kitchen,26.4,55.5,54.2,4.9,1,Dark room with motion
+2026-01-01 01:04:00,Living Room,24.7,48.7,17.5,1.3,0,Dark room with motion
+2026-01-01 01:04:00,Bedroom,24.4,59.1,20.5,5.5,1,Dark room with motion
+2026-01-01 01:04:00,Kitchen,23.3,40.6,16.3,9.2,1,Dark room with motion
+2026-01-01 01:05:00,Living Room,25.0,49.3,43.0,5.3,1,Dark room with motion
+2026-01-01 01:05:00,Bedroom,26.9,56.4,75.5,4.7,1,Dark room with motion
+2026-01-01 01:05:00,Kitchen,26.6,46.8,9.8,3.4,1,Dark room with motion
+2026-01-01 01:06:00,Living Room,25.1,55.0,80.4,2.1,1,Dark room with motion
+2026-01-01 01:06:00,Bedroom,24.2,52.8,5.2,9.9,1,Dark room with motion
+2026-01-01 01:06:00,Kitchen,22.3,49.2,17.3,1.5,1,Dark room with motion
+2026-01-01 01:07:00,Living Room,24.0,58.4,35.3,7.3,1,Dark room with motion
+2026-01-01 01:07:00,Bedroom,25.3,52.0,49.9,9.5,1,Dark room with motion
+2026-01-01 01:07:00,Kitchen,22.9,53.6,85.4,0.4,1,Dark room with motion
+2026-01-01 01:08:00,Living Room,26.5,55.0,99.2,5.3,1,Dark room with motion
+2026-01-01 01:08:00,Bedroom,23.5,59.0,39.8,7.4,1,Dark room with motion
+2026-01-01 01:08:00,Kitchen,24.8,54.4,53.3,9.1,1,Dark room with motion
+2026-01-01 01:09:00,Living Room,25.2,46.8,43.8,4.4,1,Dark room with motion
+2026-01-01 01:09:00,Bedroom,22.5,53.3,67.3,6.6,1,Dark room with motion
+2026-01-01 01:09:00,Kitchen,23.6,44.0,78.9,8.6,1,Dark room with motion
+2026-01-01 01:10:00,Living Room,25.3,42.6,31.1,1.4,1,Dark room with motion
+2026-01-01 01:10:00,Bedroom,25.4,58.2,24.2,5.4,1,Dark room with motion
+2026-01-01 01:10:00,Kitchen,26.8,52.2,29.2,6.3,1,Dark room with motion
+2026-01-01 01:11:00,Living Room,26.9,48.0,70.1,0.2,1,Dark room with motion
+2026-01-01 01:11:00,Bedroom,26.4,52.2,47.2,9.4,1,Dark room with motion
+2026-01-01 01:11:00,Kitchen,23.6,50.9,51.5,6.3,1,Dark room with motion
+2026-01-01 01:12:00,Living Room,23.2,58.3,92.8,8.4,0,Dark room with motion
+2026-01-01 01:12:00,Bedroom,25.7,55.3,77.4,4.8,1,Dark room with motion
+2026-01-01 01:12:00,Kitchen,23.2,52.9,32.5,2.6,1,Dark room with motion
+2026-01-01 01:13:00,Living Room,24.0,44.4,82.5,8.6,1,Dark room with motion
+2026-01-01 01:13:00,Bedroom,22.0,46.7,80.8,8.4,1,Dark room with motion
+2026-01-01 01:13:00,Kitchen,25.9,42.3,42.1,10.0,1,Dark room with motion
+2026-01-01 01:14:00,Living Room,22.8,48.5,63.9,9.3,0,Dark room with motion
+2026-01-01 01:14:00,Bedroom,22.3,42.8,80.1,2.7,1,Dark room with motion
+2026-01-01 01:14:00,Kitchen,25.3,42.2,84.1,1.8,1,Dark room with motion
+2026-01-01 01:15:00,Living Room,24.8,50.0,70.2,6.5,0,Dark room with motion
+2026-01-01 01:15:00,Bedroom,27.0,50.3,14.0,7.3,0,Dark room with motion
+2026-01-01 01:15:00,Kitchen,23.6,49.2,45.4,0.5,1,Dark room with motion
+2026-01-01 01:16:00,Living Room,23.8,55.7,84.1,8.2,1,Dark room with motion
+2026-01-01 01:16:00,Bedroom,23.6,55.0,81.1,4.9,1,Dark room with motion
+2026-01-01 01:16:00,Kitchen,22.7,57.6,14.1,1.5,1,Dark room with motion
+2026-01-01 01:17:00,Living Room,22.3,41.1,5.0,4.4,1,Dark room with motion
+2026-01-01 01:17:00,Bedroom,22.2,53.0,83.2,1.7,1,Dark room with motion
+2026-01-01 01:17:00,Kitchen,26.3,56.5,56.2,8.2,1,Dark room with motion
+2026-01-01 01:18:00,Living Room,24.0,54.8,29.5,7.5,1,Dark room with motion
+2026-01-01 01:18:00,Bedroom,25.8,49.3,40.0,2.2,1,Dark room with motion
+2026-01-01 01:18:00,Kitchen,25.8,42.4,13.2,1.8,1,Dark room with motion
+2026-01-01 01:19:00,Living Room,26.1,48.0,99.1,1.4,1,Dark room with motion
+2026-01-01 01:19:00,Bedroom,24.2,47.9,88.1,9.8,1,Dark room with motion
+2026-01-01 01:19:00,Kitchen,23.0,44.4,67.3,2.9,1,Dark room with motion
+2026-01-01 01:20:00,Living Room,24.8,51.0,83.7,7.1,1,Dark room with motion
+2026-01-01 01:20:00,Bedroom,22.2,52.0,51.2,2.6,1,Dark room with motion
+2026-01-01 01:20:00,Kitchen,25.8,56.5,58.3,3.9,1,Dark room with motion
+2026-01-01 01:21:00,Living Room,24.6,46.3,58.6,6.8,1,Dark room with motion
+2026-01-01 01:21:00,Bedroom,22.0,44.2,90.0,6.5,1,Dark room with motion
+2026-01-01 01:21:00,Kitchen,26.5,49.4,50.2,9.4,1,Dark room with motion
+2026-01-01 01:22:00,Living Room,23.1,51.7,23.6,6.8,1,Dark room with motion
+2026-01-01 01:22:00,Bedroom,22.5,44.1,45.2,1.8,1,Dark room with motion
+2026-01-01 01:22:00,Kitchen,26.3,46.4,39.3,0.6,1,Dark room with motion
+2026-01-01 01:23:00,Living Room,23.3,52.2,24.5,8.9,1,Dark room with motion
+2026-01-01 01:23:00,Bedroom,22.5,42.1,16.0,6.2,1,Dark room with motion
+2026-01-01 01:23:00,Kitchen,26.3,55.1,82.9,5.3,0,Dark room with motion
+2026-01-01 01:24:00,Living Room,22.2,48.0,35.8,9.5,1,Dark room with motion
+2026-01-01 01:24:00,Bedroom,26.0,43.4,98.0,5.0,1,Dark room with motion
+2026-01-01 01:24:00,Kitchen,26.9,47.6,42.8,5.8,1,Dark room with motion
+2026-01-01 01:25:00,Living Room,23.6,43.9,14.8,8.7,1,Dark room with motion
+2026-01-01 01:25:00,Bedroom,23.8,48.2,46.0,6.3,1,Dark room with motion
+2026-01-01 01:25:00,Kitchen,26.7,47.8,36.3,4.5,1,Dark room with motion
+2026-01-01 01:26:00,Living Room,24.3,53.2,57.7,3.2,1,Dark room with motion
+2026-01-01 01:26:00,Bedroom,23.9,41.9,20.8,7.2,1,Dark room with motion
+2026-01-01 01:26:00,Kitchen,23.1,51.3,76.8,2.6,1,Dark room with motion
+2026-01-01 01:27:00,Living Room,26.6,51.9,68.6,0.5,1,Dark room with motion
+2026-01-01 01:27:00,Bedroom,24.0,58.5,60.0,0.0,1,Dark room with motion
+2026-01-01 01:27:00,Kitchen,25.4,51.3,7.5,7.4,1,Dark room with motion
+2026-01-01 01:28:00,Living Room,24.5,49.3,5.5,7.9,1,Dark room with motion
+2026-01-01 01:28:00,Bedroom,26.4,47.5,58.7,2.7,1,Dark room with motion
+2026-01-01 01:28:00,Kitchen,25.9,49.9,56.0,9.7,0,Dark room with motion
+2026-01-01 01:29:00,Living Room,26.3,43.8,61.5,8.8,1,Dark room with motion
+2026-01-01 01:29:00,Bedroom,22.5,56.2,50.8,5.6,0,Dark room with motion
+2026-01-01 01:29:00,Kitchen,25.0,48.5,40.1,4.2,1,Dark room with motion
+2026-01-01 01:30:00,Living Room,26.0,56.8,32.0,3.0,1,Dark room with motion
+2026-01-01 01:30:00,Bedroom,22.1,50.4,49.0,6.9,1,Dark room with motion
+2026-01-01 01:30:00,Kitchen,25.3,47.5,63.8,0.4,1,Dark room with motion
+2026-01-01 01:31:00,Living Room,24.6,44.3,18.3,1.9,1,Dark room with motion
+2026-01-01 01:31:00,Bedroom,22.5,58.9,43.5,8.1,0,Dark room with motion
+2026-01-01 01:31:00,Kitchen,22.4,53.0,87.8,6.3,1,Dark room with motion
+2026-01-01 01:32:00,Living Room,24.2,40.7,55.8,9.9,0,Dark room with motion
+2026-01-01 01:32:00,Bedroom,22.2,54.1,33.7,9.0,1,Dark room with motion
+2026-01-01 01:32:00,Kitchen,26.7,56.7,16.2,0.6,1,Dark room with motion
+2026-01-01 01:33:00,Living Room,22.8,50.7,92.0,5.7,1,Dark room with motion
+2026-01-01 01:33:00,Bedroom,24.2,41.3,97.0,3.1,1,Dark room with motion
+2026-01-01 01:33:00,Kitchen,23.4,59.3,14.0,8.7,1,Dark room with motion
+2026-01-01 01:34:00,Living Room,26.2,59.5,85.0,9.4,1,Dark room with motion
+2026-01-01 01:34:00,Bedroom,26.0,50.9,56.6,9.0,0,Dark room with motion
+2026-01-01 01:34:00,Kitchen,25.5,49.7,48.4,3.9,1,Dark room with motion
+2026-01-01 01:35:00,Living Room,24.0,41.8,12.4,7.8,1,Dark room with motion
+2026-01-01 01:35:00,Bedroom,26.7,52.2,8.3,1.6,1,Dark room with motion
+2026-01-01 01:35:00,Kitchen,26.9,44.4,54.0,9.4,0,Dark room with motion
+2026-01-01 01:36:00,Living Room,23.2,41.0,19.6,0.6,1,Dark room with motion
+2026-01-01 01:36:00,Bedroom,24.8,58.2,56.0,6.3,1,Dark room with motion
+2026-01-01 01:36:00,Kitchen,26.0,52.4,87.1,9.5,1,Dark room with motion
+2026-01-01 01:37:00,Living Room,22.5,44.5,46.6,9.5,1,Dark room with motion
+2026-01-01 01:37:00,Bedroom,25.9,50.8,22.4,3.2,1,Dark room with motion
+2026-01-01 01:37:00,Kitchen,25.4,48.7,26.7,7.2,1,Dark room with motion
+2026-01-01 01:38:00,Living Room,26.7,43.8,15.2,5.0,1,Dark room with motion
+2026-01-01 01:38:00,Bedroom,24.5,48.7,99.5,4.9,1,Dark room with motion
+2026-01-01 01:38:00,Kitchen,24.1,41.3,61.3,2.3,1,Dark room with motion
+2026-01-01 01:39:00,Living Room,22.3,59.6,49.6,9.0,1,Dark room with motion
+2026-01-01 01:39:00,Bedroom,22.3,56.4,66.6,7.8,1,Dark room with motion
+2026-01-01 01:39:00,Kitchen,25.2,57.1,65.0,3.5,1,Dark room with motion
+2026-01-01 01:40:00,Living Room,38.0,79.2,416.9,4.3,0,High temperature
+2026-01-01 01:40:00,Bedroom,37.0,74.7,456.9,2.2,0,High temperature
+2026-01-01 01:40:00,Kitchen,34.8,64.0,532.1,7.5,0,High temperature
+2026-01-01 01:41:00,Living Room,35.6,62.2,680.2,1.5,1,High temperature
+2026-01-01 01:41:00,Bedroom,35.7,70.6,647.3,7.6,0,High temperature
+2026-01-01 01:41:00,Kitchen,35.1,67.2,465.3,1.5,1,High temperature
+2026-01-01 01:42:00,Living Room,35.8,62.5,497.6,7.1,1,High temperature
+2026-01-01 01:42:00,Bedroom,36.9,75.6,586.6,8.2,1,High temperature
+2026-01-01 01:42:00,Kitchen,38.9,64.8,412.4,1.8,1,High temperature
+2026-01-01 01:43:00,Living Room,36.4,64.8,588.3,3.1,1,High temperature
+2026-01-01 01:43:00,Bedroom,34.8,68.8,386.3,3.7,1,High temperature
+2026-01-01 01:43:00,Kitchen,38.6,78.6,474.1,6.4,0,High temperature
+2026-01-01 01:44:00,Living Room,40.0,72.3,650.4,9.1,0,High temperature
+2026-01-01 01:44:00,Bedroom,36.8,61.6,257.1,4.8,1,High temperature
+2026-01-01 01:44:00,Kitchen,36.4,71.4,498.5,8.4,1,High temperature
+2026-01-01 01:45:00,Living Room,35.4,75.9,631.5,9.9,0,High temperature
+2026-01-01 01:45:00,Bedroom,39.3,66.3,430.7,2.7,0,High temperature
+2026-01-01 01:45:00,Kitchen,39.6,66.9,500.7,3.0,1,High temperature
+2026-01-01 01:46:00,Living Room,35.2,61.2,677.2,4.0,0,High temperature
+2026-01-01 01:46:00,Bedroom,38.1,63.8,329.0,8.1,1,High temperature
+2026-01-01 01:46:00,Kitchen,39.5,62.8,555.0,8.1,1,High temperature
+2026-01-01 01:47:00,Living Room,35.7,79.3,369.1,4.3,1,High temperature
+2026-01-01 01:47:00,Bedroom,35.5,75.5,597.3,3.8,0,High temperature
+2026-01-01 01:47:00,Kitchen,35.3,60.1,507.0,9.9,1,High temperature
+2026-01-01 01:48:00,Living Room,35.2,70.4,614.5,0.9,1,High temperature
+2026-01-01 01:48:00,Bedroom,38.5,67.4,335.0,2.0,1,High temperature
+2026-01-01 01:48:00,Kitchen,36.9,77.2,539.0,6.9,0,High temperature
+2026-01-01 01:49:00,Living Room,36.5,68.1,665.5,2.5,0,High temperature
+2026-01-01 01:49:00,Bedroom,38.5,62.0,460.7,2.0,1,High temperature
+2026-01-01 01:49:00,Kitchen,36.8,65.8,608.2,9.1,0,High temperature
+2026-01-01 01:50:00,Living Room,35.6,65.5,364.6,1.4,0,High temperature
+2026-01-01 01:50:00,Bedroom,36.4,64.5,631.0,4.0,1,High temperature
+2026-01-01 01:50:00,Kitchen,35.0,72.8,602.3,2.1,0,High temperature
+2026-01-01 01:51:00,Living Room,39.1,77.0,352.4,0.5,0,High temperature
+2026-01-01 01:51:00,Bedroom,35.8,72.4,592.0,1.3,0,High temperature
+2026-01-01 01:51:00,Kitchen,39.6,74.6,448.6,8.8,1,High temperature
+2026-01-01 01:52:00,Living Room,38.5,76.4,587.2,2.9,1,High temperature
+2026-01-01 01:52:00,Bedroom,35.4,70.1,477.4,5.8,1,High temperature
+2026-01-01 01:52:00,Kitchen,38.7,78.3,361.0,7.4,0,High temperature
+2026-01-01 01:53:00,Living Room,37.1,63.8,607.9,9.6,0,High temperature
+2026-01-01 01:53:00,Bedroom,39.5,79.7,408.4,6.4,1,High temperature
+2026-01-01 01:53:00,Kitchen,39.9,61.9,435.6,8.8,1,High temperature
+2026-01-01 01:54:00,Living Room,38.7,67.7,691.0,8.8,1,High temperature
+2026-01-01 01:54:00,Bedroom,38.6,66.7,522.9,6.6,0,High temperature
+2026-01-01 01:54:00,Kitchen,34.1,64.4,570.4,5.6,1,High temperature
+2026-01-01 01:55:00,Living Room,34.3,67.0,639.3,0.3,1,High temperature
+2026-01-01 01:55:00,Bedroom,39.7,61.0,587.4,2.6,0,High temperature
+2026-01-01 01:55:00,Kitchen,38.5,77.7,347.2,5.3,0,High temperature
+2026-01-01 01:56:00,Living Room,35.5,64.6,262.2,9.6,0,High temperature
+2026-01-01 01:56:00,Bedroom,37.8,74.9,489.2,4.8,1,High temperature
+2026-01-01 01:56:00,Kitchen,37.8,64.0,649.6,8.1,1,High temperature
+2026-01-01 01:57:00,Living Room,37.5,62.8,687.6,9.0,0,High temperature
+2026-01-01 01:57:00,Bedroom,36.0,63.4,345.3,0.9,1,High temperature
+2026-01-01 01:57:00,Kitchen,34.4,79.8,283.3,1.3,0,High temperature
+2026-01-01 01:58:00,Living Room,37.5,75.5,533.9,8.8,0,High temperature
+2026-01-01 01:58:00,Bedroom,37.1,74.3,451.3,3.5,1,High temperature
+2026-01-01 01:58:00,Kitchen,35.0,75.9,367.3,1.5,1,High temperature
+2026-01-01 01:59:00,Living Room,39.1,66.6,558.7,8.6,1,High temperature
+2026-01-01 01:59:00,Bedroom,38.6,66.2,347.5,6.9,0,High temperature
+2026-01-01 01:59:00,Kitchen,35.8,71.4,380.4,5.5,0,High temperature
+2026-01-01 02:00:00,Living Room,37.7,72.5,310.8,6.9,0,High temperature
+2026-01-01 02:00:00,Bedroom,38.1,61.5,451.1,4.1,1,High temperature
+2026-01-01 02:00:00,Kitchen,35.3,68.8,584.3,2.4,0,High temperature
+2026-01-01 02:01:00,Living Room,37.3,75.2,462.7,5.0,0,High temperature
+2026-01-01 02:01:00,Bedroom,39.6,69.8,487.9,6.0,0,High temperature
+2026-01-01 02:01:00,Kitchen,34.4,70.3,466.7,9.2,1,High temperature
+2026-01-01 02:02:00,Living Room,36.8,79.2,452.8,1.8,1,High temperature
+2026-01-01 02:02:00,Bedroom,34.6,60.0,444.4,7.7,0,High temperature
+2026-01-01 02:02:00,Kitchen,34.2,71.4,319.4,9.4,1,High temperature
+2026-01-01 02:03:00,Living Room,37.8,66.5,538.7,4.1,0,High temperature
+2026-01-01 02:03:00,Bedroom,35.4,78.1,475.1,7.6,0,High temperature
+2026-01-01 02:03:00,Kitchen,40.0,64.5,379.1,2.5,1,High temperature
+2026-01-01 02:04:00,Living Room,37.5,79.9,695.6,5.3,0,High temperature
+2026-01-01 02:04:00,Bedroom,39.2,78.7,341.7,5.3,0,High temperature
+2026-01-01 02:04:00,Kitchen,35.8,68.8,693.5,9.9,0,High temperature
+2026-01-01 02:05:00,Living Room,38.8,65.4,394.4,5.5,1,High temperature
+2026-01-01 02:05:00,Bedroom,37.0,72.7,433.7,7.5,1,High temperature
+2026-01-01 02:05:00,Kitchen,36.0,62.5,334.9,8.5,1,High temperature
+2026-01-01 02:06:00,Living Room,35.4,75.2,499.3,0.2,1,High temperature
+2026-01-01 02:06:00,Bedroom,35.1,73.1,373.8,0.6,1,High temperature
+2026-01-01 02:06:00,Kitchen,37.5,60.4,632.0,1.6,0,High temperature
+2026-01-01 02:07:00,Living Room,36.7,68.9,282.3,8.0,0,High temperature
+2026-01-01 02:07:00,Bedroom,34.1,63.6,656.8,5.5,1,High temperature
+2026-01-01 02:07:00,Kitchen,35.2,73.2,576.2,6.0,0,High temperature
+2026-01-01 02:08:00,Living Room,37.0,66.0,464.8,3.6,1,High temperature
+2026-01-01 02:08:00,Bedroom,34.3,67.0,570.1,0.2,1,High temperature
+2026-01-01 02:08:00,Kitchen,37.9,72.2,599.5,8.1,0,High temperature
+2026-01-01 02:09:00,Living Room,34.6,69.5,521.5,2.5,1,High temperature
+2026-01-01 02:09:00,Bedroom,35.3,69.1,436.3,1.8,0,High temperature
+2026-01-01 02:09:00,Kitchen,39.6,64.0,668.3,0.2,0,High temperature
+2026-01-01 02:10:00,Living Room,39.7,60.2,593.4,9.7,0,High temperature
+2026-01-01 02:10:00,Bedroom,39.8,71.0,285.2,8.5,0,High temperature
+2026-01-01 02:10:00,Kitchen,37.7,68.3,507.3,1.5,0,High temperature
+2026-01-01 02:11:00,Living Room,34.5,74.6,632.0,4.7,1,High temperature
+2026-01-01 02:11:00,Bedroom,35.9,79.4,579.9,3.7,1,High temperature
+2026-01-01 02:11:00,Kitchen,35.3,69.3,674.2,7.3,1,High temperature
+2026-01-01 02:12:00,Living Room,39.2,67.6,633.3,2.4,0,High temperature
+2026-01-01 02:12:00,Bedroom,39.6,65.2,561.8,9.9,1,High temperature
+2026-01-01 02:12:00,Kitchen,34.5,73.5,402.9,0.7,1,High temperature
+2026-01-01 02:13:00,Living Room,38.5,65.7,400.8,8.5,1,High temperature
+2026-01-01 02:13:00,Bedroom,39.1,68.9,678.8,6.5,1,High temperature
+2026-01-01 02:13:00,Kitchen,39.3,69.8,313.7,1.5,0,High temperature
+2026-01-01 02:14:00,Living Room,34.3,65.7,312.9,4.4,1,High temperature
+2026-01-01 02:14:00,Bedroom,37.1,65.6,264.4,6.1,1,High temperature
+2026-01-01 02:14:00,Kitchen,37.9,62.2,256.2,2.5,1,High temperature
+2026-01-01 02:15:00,Living Room,36.4,76.2,420.0,5.3,1,High temperature
+2026-01-01 02:15:00,Bedroom,34.1,70.3,405.2,4.2,1,High temperature
+2026-01-01 02:15:00,Kitchen,38.7,78.8,260.0,6.0,0,High temperature
+2026-01-01 02:16:00,Living Room,35.7,75.8,534.6,9.3,0,High temperature
+2026-01-01 02:16:00,Bedroom,34.3,68.9,496.1,1.5,1,High temperature
+2026-01-01 02:16:00,Kitchen,39.9,60.3,453.6,8.4,1,High temperature
+2026-01-01 02:17:00,Living Room,36.9,79.6,463.7,1.3,1,High temperature
+2026-01-01 02:17:00,Bedroom,39.7,65.3,476.8,0.9,1,High temperature
+2026-01-01 02:17:00,Kitchen,39.6,70.0,687.0,2.6,1,High temperature
+2026-01-01 02:18:00,Living Room,39.2,69.0,375.8,8.6,1,High temperature
+2026-01-01 02:18:00,Bedroom,37.2,79.5,333.9,3.0,1,High temperature
+2026-01-01 02:18:00,Kitchen,36.4,64.0,556.0,1.8,0,High temperature
+2026-01-01 02:19:00,Living Room,35.6,67.1,407.0,7.2,1,High temperature
+2026-01-01 02:19:00,Bedroom,36.2,77.1,507.4,2.1,0,High temperature
+2026-01-01 02:19:00,Kitchen,36.1,60.8,472.6,1.2,1,High temperature
+2026-01-01 02:20:00,Living Room,38.5,62.6,613.1,9.4,0,High temperature
+2026-01-01 02:20:00,Bedroom,38.3,74.3,696.8,3.4,1,High temperature
+2026-01-01 02:20:00,Kitchen,37.1,70.7,330.1,6.1,1,High temperature
+2026-01-01 02:21:00,Living Room,39.6,65.3,267.8,1.1,1,High temperature
+2026-01-01 02:21:00,Bedroom,35.6,60.7,375.7,1.9,1,High temperature
+2026-01-01 02:21:00,Kitchen,36.3,66.8,397.6,0.9,1,High temperature
+2026-01-01 02:22:00,Living Room,35.2,75.1,695.9,9.3,1,High temperature
+2026-01-01 02:22:00,Bedroom,37.2,66.3,598.3,7.6,0,High temperature
+2026-01-01 02:22:00,Kitchen,39.4,68.7,595.1,8.1,1,High temperature
+2026-01-01 02:23:00,Living Room,39.6,61.9,697.4,7.7,1,High temperature
+2026-01-01 02:23:00,Bedroom,37.9,60.7,596.6,8.0,0,High temperature
+2026-01-01 02:23:00,Kitchen,39.1,62.0,374.2,4.1,1,High temperature
+2026-01-01 02:24:00,Living Room,36.7,65.3,426.7,4.3,0,High temperature
+2026-01-01 02:24:00,Bedroom,35.6,77.9,441.7,3.3,1,High temperature
+2026-01-01 02:24:00,Kitchen,36.5,65.1,476.2,1.5,1,High temperature
+2026-01-01 02:25:00,Living Room,37.4,68.3,620.8,2.6,0,High temperature
+2026-01-01 02:25:00,Bedroom,38.7,79.4,627.2,1.4,1,High temperature
+2026-01-01 02:25:00,Kitchen,35.0,76.4,512.9,2.6,0,High temperature
+2026-01-01 02:26:00,Living Room,34.7,71.3,574.5,0.6,1,High temperature
+2026-01-01 02:26:00,Bedroom,38.9,61.4,480.5,2.6,0,High temperature
+2026-01-01 02:26:00,Kitchen,34.7,78.7,652.6,1.9,1,High temperature
+2026-01-01 02:27:00,Living Room,37.5,74.4,449.2,1.6,1,High temperature
+2026-01-01 02:27:00,Bedroom,40.0,69.1,642.6,4.8,0,High temperature
+2026-01-01 02:27:00,Kitchen,34.5,62.3,668.3,9.5,1,High temperature
+2026-01-01 02:28:00,Living Room,36.1,69.0,437.3,1.9,0,High temperature
+2026-01-01 02:28:00,Bedroom,35.5,74.1,280.2,0.4,0,High temperature
+2026-01-01 02:28:00,Kitchen,36.0,73.1,292.3,9.5,0,High temperature
+2026-01-01 02:29:00,Living Room,39.3,62.7,394.1,3.7,1,High temperature
+2026-01-01 02:29:00,Bedroom,35.8,61.2,416.0,2.5,1,High temperature
+2026-01-01 02:29:00,Kitchen,35.2,65.2,532.1,3.9,1,High temperature
+2026-01-01 02:30:00,Living Room,48.0,40.4,213.7,82.6,0,Smoke emergency
+2026-01-01 02:30:00,Bedroom,47.8,43.2,338.1,66.8,1,Smoke emergency
+2026-01-01 02:30:00,Kitchen,50.5,44.7,237.5,67.8,0,Smoke emergency
+2026-01-01 02:31:00,Living Room,41.9,40.0,252.3,86.7,0,Smoke emergency
+2026-01-01 02:31:00,Bedroom,49.4,37.2,326.4,90.3,0,Smoke emergency
+2026-01-01 02:31:00,Kitchen,40.5,36.1,164.9,90.8,0,Smoke emergency
+2026-01-01 02:32:00,Living Room,46.3,28.8,201.7,86.1,1,Smoke emergency
+2026-01-01 02:32:00,Bedroom,41.4,42.8,329.3,71.0,1,Smoke emergency
+2026-01-01 02:32:00,Kitchen,54.6,39.2,283.2,74.2,1,Smoke emergency
+2026-01-01 02:33:00,Living Room,40.6,39.6,113.0,65.1,0,Smoke emergency
+2026-01-01 02:33:00,Bedroom,54.2,40.1,241.5,79.6,1,Smoke emergency
+2026-01-01 02:33:00,Kitchen,44.9,35.4,229.3,82.9,0,Smoke emergency
+2026-01-01 02:34:00,Living Room,54.9,26.6,215.4,70.4,1,Smoke emergency
+2026-01-01 02:34:00,Bedroom,44.3,28.5,329.2,79.9,0,Smoke emergency
+2026-01-01 02:34:00,Kitchen,40.5,26.3,221.0,67.4,1,Smoke emergency
+2026-01-01 02:35:00,Living Room,54.8,29.2,159.4,82.2,1,Smoke emergency
+2026-01-01 02:35:00,Bedroom,48.7,32.5,348.0,69.2,1,Smoke emergency
+2026-01-01 02:35:00,Kitchen,50.3,42.4,210.9,82.0,1,Smoke emergency
+2026-01-01 02:36:00,Living Room,42.6,26.4,318.4,73.6,0,Smoke emergency
+2026-01-01 02:36:00,Bedroom,41.0,42.3,350.7,67.7,1,Smoke emergency
+2026-01-01 02:36:00,Kitchen,40.8,42.1,170.4,81.4,1,Smoke emergency
+2026-01-01 02:37:00,Living Room,51.9,34.8,250.2,94.7,1,Smoke emergency
+2026-01-01 02:37:00,Bedroom,52.5,26.0,243.3,91.6,0,Smoke emergency
+2026-01-01 02:37:00,Kitchen,50.3,30.3,225.6,76.0,0,Smoke emergency
+2026-01-01 02:38:00,Living Room,46.9,31.5,191.6,72.5,1,Smoke emergency
+2026-01-01 02:38:00,Bedroom,42.2,42.4,280.6,69.0,0,Smoke emergency
+2026-01-01 02:38:00,Kitchen,52.7,29.8,145.2,65.3,1,Smoke emergency
+2026-01-01 02:39:00,Living Room,51.4,44.7,113.5,87.4,1,Smoke emergency
+2026-01-01 02:39:00,Bedroom,48.9,40.1,207.8,65.3,0,Smoke emergency
+2026-01-01 02:39:00,Kitchen,54.9,30.2,156.8,68.7,0,Smoke emergency
+2026-01-01 02:40:00,Living Room,48.9,40.8,325.9,91.8,0,Smoke emergency
+2026-01-01 02:40:00,Bedroom,43.7,36.1,189.2,74.9,0,Smoke emergency
+2026-01-01 02:40:00,Kitchen,50.2,44.5,225.1,81.1,1,Smoke emergency
+2026-01-01 02:41:00,Living Room,41.6,29.7,258.3,67.0,0,Smoke emergency
+2026-01-01 02:41:00,Bedroom,41.9,29.0,329.6,67.9,0,Smoke emergency
+2026-01-01 02:41:00,Kitchen,50.9,26.4,307.6,83.9,0,Smoke emergency
+2026-01-01 02:42:00,Living Room,52.4,39.4,275.9,74.7,0,Smoke emergency
+2026-01-01 02:42:00,Bedroom,54.4,36.8,299.3,78.1,0,Smoke emergency
+2026-01-01 02:42:00,Kitchen,55.0,28.2,160.7,81.2,1,Smoke emergency
+2026-01-01 02:43:00,Living Room,48.6,26.0,221.3,82.5,0,Smoke emergency
+2026-01-01 02:43:00,Bedroom,49.9,39.4,292.5,88.7,0,Smoke emergency
+2026-01-01 02:43:00,Kitchen,48.1,37.1,130.4,73.2,0,Smoke emergency
+2026-01-01 02:44:00,Living Room,53.1,38.6,127.1,82.8,1,Smoke emergency
+2026-01-01 02:44:00,Bedroom,51.0,41.5,278.0,82.7,1,Smoke emergency
+2026-01-01 02:44:00,Kitchen,46.7,42.3,317.0,80.6,1,Smoke emergency
+2026-01-01 02:45:00,Living Room,40.8,27.9,157.9,76.2,0,Smoke emergency
+2026-01-01 02:45:00,Bedroom,47.6,29.7,131.7,75.1,0,Smoke emergency
+2026-01-01 02:45:00,Kitchen,45.8,40.5,340.8,68.3,0,Smoke emergency
+2026-01-01 02:46:00,Living Room,54.4,33.0,115.3,92.7,0,Smoke emergency
+2026-01-01 02:46:00,Bedroom,47.8,36.0,163.5,89.6,1,Smoke emergency
+2026-01-01 02:46:00,Kitchen,40.5,38.7,385.1,89.9,1,Smoke emergency
+2026-01-01 02:47:00,Living Room,40.8,43.8,381.1,81.0,0,Smoke emergency
+2026-01-01 02:47:00,Bedroom,46.9,33.4,135.8,67.9,1,Smoke emergency
+2026-01-01 02:47:00,Kitchen,52.5,27.9,168.0,81.5,1,Smoke emergency
+2026-01-01 02:48:00,Living Room,42.4,36.3,210.4,83.8,0,Smoke emergency
+2026-01-01 02:48:00,Bedroom,42.3,43.3,370.7,89.9,0,Smoke emergency
+2026-01-01 02:48:00,Kitchen,49.3,37.8,307.1,65.5,0,Smoke emergency
+2026-01-01 02:49:00,Living Room,48.8,40.6,213.2,65.4,0,Smoke emergency
+2026-01-01 02:49:00,Bedroom,47.6,33.7,201.9,72.5,0,Smoke emergency
+2026-01-01 02:49:00,Kitchen,45.6,44.4,151.9,74.6,1,Smoke emergency
+2026-01-01 02:50:00,Living Room,48.1,35.0,293.1,93.5,1,Smoke emergency
+2026-01-01 02:50:00,Bedroom,50.4,25.5,178.7,78.9,1,Smoke emergency
+2026-01-01 02:50:00,Kitchen,49.3,38.6,324.0,80.5,0,Smoke emergency
+2026-01-01 02:51:00,Living Room,45.9,25.8,130.0,84.6,0,Smoke emergency
+2026-01-01 02:51:00,Bedroom,40.2,36.2,325.3,89.8,0,Smoke emergency
+2026-01-01 02:51:00,Kitchen,49.3,38.9,357.7,68.7,0,Smoke emergency
+2026-01-01 02:52:00,Living Room,40.4,41.7,123.0,70.8,1,Smoke emergency
+2026-01-01 02:52:00,Bedroom,46.7,31.7,149.8,78.5,1,Smoke emergency
+2026-01-01 02:52:00,Kitchen,51.5,42.9,295.8,68.7,1,Smoke emergency
+2026-01-01 02:53:00,Living Room,53.7,26.8,222.1,93.3,0,Smoke emergency
+2026-01-01 02:53:00,Bedroom,46.2,38.3,237.0,87.6,1,Smoke emergency
+2026-01-01 02:53:00,Kitchen,42.2,37.3,169.8,85.0,1,Smoke emergency
+2026-01-01 02:54:00,Living Room,53.3,41.4,247.9,88.2,1,Smoke emergency
+2026-01-01 02:54:00,Bedroom,47.4,28.9,358.3,89.7,0,Smoke emergency
+2026-01-01 02:54:00,Kitchen,53.2,44.2,168.5,93.0,0,Smoke emergency
+2026-01-01 02:55:00,Living Room,46.3,36.2,202.8,73.7,1,Smoke emergency
+2026-01-01 02:55:00,Bedroom,41.2,34.9,366.3,83.9,0,Smoke emergency
+2026-01-01 02:55:00,Kitchen,46.4,34.3,162.8,89.7,1,Smoke emergency
+2026-01-01 02:56:00,Living Room,50.7,40.2,272.5,90.9,1,Smoke emergency
+2026-01-01 02:56:00,Bedroom,53.2,39.6,339.6,84.9,0,Smoke emergency
+2026-01-01 02:56:00,Kitchen,54.9,33.4,344.2,87.3,1,Smoke emergency
+2026-01-01 02:57:00,Living Room,53.9,32.9,269.6,68.2,1,Smoke emergency
+2026-01-01 02:57:00,Bedroom,52.6,32.9,218.2,72.4,1,Smoke emergency
+2026-01-01 02:57:00,Kitchen,52.1,42.9,121.0,82.2,1,Smoke emergency
+2026-01-01 02:58:00,Living Room,49.2,33.9,219.6,79.2,0,Smoke emergency
+2026-01-01 02:58:00,Bedroom,47.5,34.4,345.4,87.4,1,Smoke emergency
+2026-01-01 02:58:00,Kitchen,52.0,42.1,146.0,82.5,1,Smoke emergency
+2026-01-01 02:59:00,Living Room,51.1,29.8,301.4,72.7,0,Smoke emergency
+2026-01-01 02:59:00,Bedroom,54.2,32.6,362.7,94.6,0,Smoke emergency
+2026-01-01 02:59:00,Kitchen,42.5,41.4,109.6,76.8,0,Smoke emergency
+2026-01-01 03:00:00,Living Room,50.3,35.7,216.4,89.4,0,Smoke emergency
+2026-01-01 03:00:00,Bedroom,47.0,42.8,169.0,70.1,0,Smoke emergency
+2026-01-01 03:00:00,Kitchen,54.6,29.9,174.9,69.2,0,Smoke emergency
+2026-01-01 03:01:00,Living Room,43.4,35.1,397.3,65.4,0,Smoke emergency
+2026-01-01 03:01:00,Bedroom,47.7,41.1,206.6,77.3,1,Smoke emergency
+2026-01-01 03:01:00,Kitchen,51.1,40.7,141.0,76.8,0,Smoke emergency
+2026-01-01 03:02:00,Living Room,40.0,31.0,266.5,75.0,1,Smoke emergency
+2026-01-01 03:02:00,Bedroom,46.9,28.6,258.9,86.2,0,Smoke emergency
+2026-01-01 03:02:00,Kitchen,41.4,41.9,152.5,87.9,1,Smoke emergency
+2026-01-01 03:03:00,Living Room,51.7,29.1,156.0,79.9,1,Smoke emergency
+2026-01-01 03:03:00,Bedroom,43.4,39.5,351.2,67.4,0,Smoke emergency
+2026-01-01 03:03:00,Kitchen,52.0,42.4,309.5,85.2,0,Smoke emergency
+2026-01-01 03:04:00,Living Room,49.8,43.4,130.2,74.5,1,Smoke emergency
+2026-01-01 03:04:00,Bedroom,54.2,33.9,302.6,90.2,0,Smoke emergency
+2026-01-01 03:04:00,Kitchen,42.4,41.0,366.2,66.5,0,Smoke emergency
+2026-01-01 03:05:00,Living Room,45.3,38.0,254.2,72.8,1,Smoke emergency
+2026-01-01 03:05:00,Bedroom,41.8,27.1,291.3,75.5,1,Smoke emergency
+2026-01-01 03:05:00,Kitchen,50.4,38.7,261.8,93.0,1,Smoke emergency
+2026-01-01 03:06:00,Living Room,52.5,26.5,321.9,94.7,0,Smoke emergency
+2026-01-01 03:06:00,Bedroom,48.7,37.5,206.0,85.4,0,Smoke emergency
+2026-01-01 03:06:00,Kitchen,55.0,34.8,118.4,82.9,1,Smoke emergency
+2026-01-01 03:07:00,Living Room,43.7,31.6,319.3,70.5,1,Smoke emergency
+2026-01-01 03:07:00,Bedroom,40.7,42.5,308.1,66.2,1,Smoke emergency
+2026-01-01 03:07:00,Kitchen,48.4,30.7,279.0,78.0,0,Smoke emergency
+2026-01-01 03:08:00,Living Room,44.3,38.6,116.2,93.7,0,Smoke emergency
+2026-01-01 03:08:00,Bedroom,51.1,34.3,166.0,89.4,0,Smoke emergency
+2026-01-01 03:08:00,Kitchen,43.3,34.0,238.8,89.8,0,Smoke emergency
+2026-01-01 03:09:00,Living Room,49.6,38.0,181.1,76.2,1,Smoke emergency
+2026-01-01 03:09:00,Bedroom,51.8,33.7,231.5,72.4,1,Smoke emergency
+2026-01-01 03:09:00,Kitchen,48.8,29.7,119.3,88.0,1,Smoke emergency
+2026-01-01 03:10:00,Living Room,45.7,33.6,344.5,74.6,0,Smoke emergency
+2026-01-01 03:10:00,Bedroom,54.1,38.2,229.5,87.4,1,Smoke emergency
+2026-01-01 03:10:00,Kitchen,46.2,35.5,195.3,68.1,1,Smoke emergency
+2026-01-01 03:11:00,Living Room,41.9,33.2,267.1,92.9,1,Smoke emergency
+2026-01-01 03:11:00,Bedroom,49.3,34.2,106.1,72.5,1,Smoke emergency
+2026-01-01 03:11:00,Kitchen,43.3,30.5,220.4,80.9,1,Smoke emergency
+2026-01-01 03:12:00,Living Room,42.4,26.9,264.9,74.9,0,Smoke emergency
+2026-01-01 03:12:00,Bedroom,43.3,25.5,382.4,68.2,1,Smoke emergency
+2026-01-01 03:12:00,Kitchen,42.2,44.6,285.3,83.3,0,Smoke emergency
+2026-01-01 03:13:00,Living Room,41.3,44.5,161.2,83.7,1,Smoke emergency
+2026-01-01 03:13:00,Bedroom,45.8,43.6,144.8,94.9,1,Smoke emergency
+2026-01-01 03:13:00,Kitchen,49.7,44.4,117.3,92.7,0,Smoke emergency
+2026-01-01 03:14:00,Living Room,50.6,28.0,260.0,85.2,1,Smoke emergency
+2026-01-01 03:14:00,Bedroom,42.3,29.9,356.3,66.0,0,Smoke emergency
+2026-01-01 03:14:00,Kitchen,55.0,25.1,148.3,85.2,1,Smoke emergency
+2026-01-01 03:15:00,Living Room,48.8,38.7,276.4,76.0,0,Smoke emergency
+2026-01-01 03:15:00,Bedroom,48.9,29.2,268.9,91.5,0,Smoke emergency
+2026-01-01 03:15:00,Kitchen,47.1,31.4,125.8,72.3,1,Smoke emergency
+2026-01-01 03:16:00,Living Room,54.8,29.4,344.5,70.1,1,Smoke emergency
+2026-01-01 03:16:00,Bedroom,46.3,31.5,339.5,93.7,0,Smoke emergency
+2026-01-01 03:16:00,Kitchen,42.3,40.5,144.4,92.4,0,Smoke emergency
+2026-01-01 03:17:00,Living Room,45.0,28.1,103.5,72.4,0,Smoke emergency
+2026-01-01 03:17:00,Bedroom,52.0,44.4,130.2,82.8,1,Smoke emergency
+2026-01-01 03:17:00,Kitchen,48.1,31.4,185.0,82.2,1,Smoke emergency
+2026-01-01 03:18:00,Living Room,47.0,38.0,138.5,92.9,0,Smoke emergency
+2026-01-01 03:18:00,Bedroom,52.3,38.1,313.0,86.5,0,Smoke emergency
+2026-01-01 03:18:00,Kitchen,49.2,30.6,129.9,83.2,1,Smoke emergency
+2026-01-01 03:19:00,Living Room,43.6,26.2,264.7,69.8,0,Smoke emergency
+2026-01-01 03:19:00,Bedroom,51.9,41.4,192.9,81.5,0,Smoke emergency
+2026-01-01 03:19:00,Kitchen,47.1,38.1,163.0,94.4,1,Smoke emergency
